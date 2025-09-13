@@ -1,0 +1,8 @@
+com\example\chatbot\AiChatbotApplication.class
+com\example\chatbot\dto\ChatRequest.class
+com\example\chatbot\service\AIService.class
+com\example\chatbot\dto\ChatResponse.class
+com\example\chatbot\model\ChatMessage.class
+com\example\chatbot\controller\ChatController.class
+com\example\chatbot\model\ChatMessage$MessageType.class
+com\example\chatbot\service\ChatService.class
